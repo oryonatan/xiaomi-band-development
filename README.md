@@ -58,6 +58,8 @@ node scripts/emulator-grpc.js screenshot /tmp/screen.png
 # Follow the prompt to tap the RPK file in the file picker
 ```
 
+If you get errors in your terminal, or in the Mi Fitness debug page, check the [Troubleshooting section](docs/deployment-real-device.md#troubleshooting).
+
 ## How Vela JS Quick Apps Work
 
 The band runs **Xiaomi Vela OS** (based on NuttX RTOS). Apps are built with the **Vela JS Quick App** framework - a Vue.js-like MVVM framework.
@@ -169,7 +171,7 @@ There is no official way to sideload apps on the international Mi Band 8 Pro. Th
 2. It loads Mi Fitness's APK classes via `PathClassLoader`
 3. It launches the hidden `ThirdAppDebugFragment` via `ActivityManager`
 4. ADB `input` commands automate the debug page UI (enter package name, tap install)
-5. The Samsung file picker opens - you tap the RPK file to install
+5. The phone's file picker opens - you tap the RPK file to install
 
 ```bash
 ./scripts/deploy.sh --project <your-app-dir>
