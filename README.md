@@ -14,6 +14,7 @@ Tools and documentation for developing third-party apps on Xiaomi smartwatches a
 | Xiaomi Smart Band 9 Pro | Capsule 1.74" | 336x480 | 168 |
 | Xiaomi Smart Band 10 | Capsule 1.725" | 212x520 | 106 |
 | REDMI Watch 5 | Rectangle 2.07" | 432x514 | 216 |
+| REDMI Watch 6 | Rectangle 2.07" | 432x514 | 216 |
 
 See the [multi-screen adaptation guide](https://iot.mi.com/vela/quickapp/en/guide/multi-screens/) for designing apps across devices.
 
